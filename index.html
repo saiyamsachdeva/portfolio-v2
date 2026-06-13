@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Saiyam Sachdeva</title>
+<meta name="description" content="Software Engineer — Distributed Systems, Cloud, AI"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+
+<!-- CURSOR -->
+<div id="cursor"></div>
+<div id="cursor-follower"></div>
+
+<!-- LOADER -->
+<div id="loader">
+  <div class="loader-logo" id="loader-logo">Saiyam Sachdeva</div>
+  <div class="loader-progress"><div class="loader-fill" id="loader-fill"></div></div>
+  <div class="loader-pct" id="loader-pct">0%</div>
+</div>
+
+<!-- CANVAS BACKGROUND -->
+<canvas id="bg-canvas"></canvas>
+
+<!-- NAV -->
+<nav id="navbar">
+  <div class="nav-brand">Saiyam Sachdeva</div>
+  <div class="nav-links">
+    <a href="#experience">Experience</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#achievements">Achievements</a>
+  </div>
+  <a class="nav-cta" href="mailto:saiyamsachdeva40@gmail.com">Get in touch →</a>
+</nav>
+
+<!-- SCROLL CONTAINER -->
+<div id="scroll-container">
+
+  <!-- HERO -->
+  <section id="hero">
+    <div style="position:relative;z-index:2;">
+      <div class="hero-eyebrow" id="hero-eyebrow">Software Development Engineer</div>
+      <h1 class="hero-title" id="hero-title">
+        <span class="split-line">
+          <span class="word">Engineer.</span>
+        </span>
+        <span class="split-line">
+          <span class="word hero-gradient-text">Architect.</span>
+        </span>
+        <span class="split-line">
+          <span class="word">Builder.</span>
+        </span>
+      </h1>
+      <p class="hero-sub" id="hero-sub">
+        Shipping distributed systems that scale.<br/>
+        Backend infrastructure for the AI era.
+      </p>
+    </div>
+    <div class="hero-scroll-indicator" id="hero-scroll">
+      <div class="scroll-line"></div>
+      <span class="scroll-label">Scroll</span>
+    </div>
+  </section>
+
+  <!-- HOLOGRAM / STATS -->
+  <section id="hologram">
+    <div class="hologram-canvas-wrap reveal" id="holo-wrap">
+      <canvas id="holo-canvas"></canvas>
+      <div class="holo-ring"></div>
+      <div class="holo-ring-2"></div>
+    </div>
+    <div class="holo-stats reveal reveal-delay-1">
+      <div class="stat">
+        <div class="holo-stat-num hero-gradient-text" id="stat-qps">0</div>
+        <div class="holo-stat-label">QPS — RAG platform</div>
+      </div>
+      <div class="stat">
+        <div class="holo-stat-num" style="background:linear-gradient(135deg,#bf5af2,#32d2ff);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;" id="stat-s3">0</div>
+        <div class="holo-stat-label">S3 objects migrated</div>
+      </div>
+      <div class="stat">
+        <div class="holo-stat-num" style="background:linear-gradient(135deg,#30d158,#2997ff);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;" id="stat-deploy">0%</div>
+        <div class="holo-stat-label">faster deployments</div>
+      </div>
+      <div class="stat">
+        <div class="holo-stat-num" style="background:linear-gradient(135deg,#ff9f0a,#bf5af2);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">Top 2%</div>
+        <div class="holo-stat-label">LeetCode globally</div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- EXPERIENCE -->
+  <section id="experience">
+    <div>
+      <span class="section-eyebrow reveal">Experience</span>
+      <h2 class="section-title reveal reveal-delay-1">Where ideas<br/>became systems.</h2>
+      <p class="section-body reveal reveal-delay-2">
+        Real-world engineering at pace — from zero-to-production SaaS to
+        multi-million-object cloud migrations.
+      </p>
+      <div class="exp-timeline">
+        <div class="exp-item reveal">
+          <div class="exp-head">
+            <div>
+              <div class="exp-role">Software Development Engineer</div>
+              <div class="exp-co">Compro Technologies · New Delhi</div>
+            </div>
+            <span class="exp-period">Jul 2024 – Present</span>
+          </div>
+          <ul class="exp-list">
+            <li>Designed &amp; launched <strong>RAG-based SaaS platform</strong> (OpenAI + Chroma DB) — <strong>40–60 QPS</strong>, p50 &lt; 100ms, compliance-ready.</li>
+            <li>Distributed microservices migrated <strong>10M+ S3 objects</strong> via DynamoDB GSIs — query latency cut by <strong>780ms</strong>.</li>
+            <li>End-to-end CI/CD automation (Docker + GitHub Actions + ECS/ECR) — hotfix deploys <strong>75% faster</strong>.</li>
+            <li>Implemented <strong>JWT RS256 authentication + RBAC</strong> — passed third-party compliance audits.</li>
+            <li>Apache <strong>Kafka</strong> for real-time metadata streaming — data freshness ↑ 30%, enabled analytics &amp; recommendations.</li>
+            <li>Led full migration: <strong>AWS CodePipeline → GitHub Actions</strong> across all teams.</li>
+            <li>Test coverage to <strong>87%</strong> with Jest + Selenium — manual bug reports ↓ 40%.</li>
+          </ul>
+        </div>
+        <div class="exp-item reveal reveal-delay-1">
+          <div class="exp-head">
+            <div>
+              <div class="exp-role">Co-Mentor</div>
+              <div class="exp-co">Geekster · New Delhi</div>
+            </div>
+            <span class="exp-period">Dec 2023 – Feb 2024</span>
+          </div>
+          <ul class="exp-list">
+            <li>Led sessions for <strong>360 students</strong> — DSA, Algorithms, Full Stack Development.</li>
+            <li>Weekly code reviews; improved individual and group assessment performance consistently.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div style="width:100%;">
+      <span class="section-eyebrow reveal">Skills</span>
+      <h2 class="section-title reveal reveal-delay-1">Built for<br/>the full stack.</h2>
+      <div class="skills-bento">
+        <!-- Languages -->
+        <div class="bento-card span-6 reveal">
+          <div class="bento-label">Languages</div>
+          <div class="bento-tags">
+            <span class="btag primary">Java</span>
+            <span class="btag primary">JavaScript</span>
+            <span class="btag">Golang</span>
+            <span class="btag">C++</span>
+            <span class="btag">SQL</span>
+          </div>
+        </div>
+        <!-- Stat -->
+        <div class="bento-card span-3 reveal reveal-delay-1" style="display:flex;flex-direction:column;justify-content:center;">
+          <div class="bento-big-num">87%</div>
+          <div class="bento-big-label">test coverage achieved</div>
+        </div>
+        <!-- Stat 2 -->
+        <div class="bento-card span-3 reveal reveal-delay-2" style="display:flex;flex-direction:column;justify-content:center;background:rgba(41,151,255,0.06);border-color:rgba(41,151,255,0.15);">
+          <div class="bento-big-num" style="background:linear-gradient(135deg,var(--purple),var(--cyan));-webkit-background-clip:text;background-clip:text;">9.09</div>
+          <div class="bento-big-label">GPA — B.Tech GGSIPU</div>
+        </div>
+        <!-- Frameworks -->
+        <div class="bento-card span-4 reveal">
+          <div class="bento-label">Frameworks</div>
+          <div class="bento-tags">
+            <span class="btag primary">Spring Boot</span>
+            <span class="btag primary">Node.js</span>
+            <span class="btag">Express.js</span>
+            <span class="btag">LangChain</span>
+            <span class="btag">REST APIs</span>
+          </div>
+        </div>
+        <!-- Databases -->
+        <div class="bento-card span-4 reveal reveal-delay-1">
+          <div class="bento-label">Databases &amp; Cache</div>
+          <div class="bento-tags">
+            <span class="btag primary">DynamoDB</span>
+            <span class="btag">MongoDB</span>
+            <span class="btag">MySQL</span>
+            <span class="btag">Redis</span>
+            <span class="btag">Chroma DB</span>
+          </div>
+        </div>
+        <!-- Cloud -->
+        <div class="bento-card span-4 reveal reveal-delay-2">
+          <div class="bento-label">Cloud &amp; DevOps</div>
+          <div class="bento-tags">
+            <span class="btag primary">AWS</span>
+            <span class="btag">Docker</span>
+            <span class="btag">Kubernetes</span>
+            <span class="btag">Terraform</span>
+            <span class="btag">GitHub Actions</span>
+            <span class="btag">CI/CD</span>
+          </div>
+        </div>
+        <!-- Streaming -->
+        <div class="bento-card span-6 reveal">
+          <div class="bento-label">Streaming &amp; Observability</div>
+          <div class="bento-tags">
+            <span class="btag primary">Apache Kafka</span>
+            <span class="btag">New Relic</span>
+            <span class="btag">Distributed Systems</span>
+            <span class="btag">Microservices</span>
+          </div>
+        </div>
+        <!-- Testing -->
+        <div class="bento-card span-6 reveal reveal-delay-1">
+          <div class="bento-label">Testing &amp; Architecture</div>
+          <div class="bento-tags">
+            <span class="btag">Jest</span>
+            <span class="btag">Selenium</span>
+            <span class="btag">System Design</span>
+            <span class="btag">LLD</span>
+            <span class="btag">IaC</span>
+            <span class="btag">OOP</span>
+            <span class="btag">DSA</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div style="width:100%;">
+      <span class="section-eyebrow reveal">Projects</span>
+      <h2 class="section-title reveal reveal-delay-1">Shipped to<br/>the world.</h2>
+      <div class="project-showcase reveal reveal-delay-2">
+        <div class="project-visual">
+          <canvas id="project-canvas"></canvas>
+          <div class="project-visual-label">Arogya Locker</div>
+        </div>
+        <div class="project-body">
+          <div class="project-name">Arogya Locker — Decentralized EHR</div>
+          <div class="project-tech">
+            <span class="btag">Solidity</span>
+            <span class="btag">Ethereum</span>
+            <span class="btag">IPFS</span>
+            <span class="btag">MetaMask</span>
+            <span class="btag">ReactJS</span>
+            <span class="btag">Truffle</span>
+          </div>
+          <p class="project-desc-text">
+            Decentralized Electronic Health Records platform serving <strong>10,000+ users</strong>.
+            Secure, tamper-proof storage via IPFS. Wallet-based authentication with MetaMask.
+            Role-based dashboards for Admin, Doctor &amp; Patient — engagement up <strong>30%</strong>.
+          </p>
+          <div class="project-actions">
+            <a class="btn-primary-pill" href="#" target="_blank">↗ Live Demo</a>
+            <a class="btn-ghost-pill" href="#" target="_blank">View Code</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- ACHIEVEMENTS -->
+  <section id="achievements">
+    <div style="width:100%;">
+      <span class="section-eyebrow reveal">Achievements</span>
+      <h2 class="section-title reveal reveal-delay-1">Competing at<br/>the top.</h2>
+      <div class="ach-grid">
+        <div class="ach-tile reveal">
+          <div class="ach-icon-wrap">⚔️</div>
+          <div class="ach-name">Meta Hacker Cup 2024</div>
+          <div class="ach-detail-text">Global Rank 1209 — Qualified Round 2.<br/>India Rank 927 in 2023 Round 2.</div>
+        </div>
+        <div class="ach-tile reveal reveal-delay-1">
+          <div class="ach-icon-wrap">⚡</div>
+          <div class="ach-name">LeetCode Knight</div>
+          <div class="ach-detail-text">Rating 2021 · Top 2% globally.<br/>Global Rank 58 in Bi-Weekly Contest 155.</div>
+        </div>
+        <div class="ach-tile reveal reveal-delay-2">
+          <div class="ach-icon-wrap">🏆</div>
+          <div class="ach-name">TCS CodeVita</div>
+          <div class="ach-detail-text">Global Rank 129 — top competitive programming contest in India.</div>
+        </div>
+        <div class="ach-tile reveal">
+          <div class="ach-icon-wrap">🛒</div>
+          <div class="ach-name">Flipkart GRID 5.0</div>
+          <div class="ach-detail-text">Team Semi-finalist — Health+ track. National competition.</div>
+        </div>
+        <div class="ach-tile reveal reveal-delay-1">
+          <div class="ach-icon-wrap">🏐</div>
+          <div class="ach-name">National Volleyball</div>
+          <div class="ach-detail-text">Team 2nd place — National Championship. Beyond the screen.</div>
+        </div>
+        <div class="ach-tile reveal reveal-delay-2">
+          <div class="ach-icon-wrap">🎓</div>
+          <div class="ach-name">B.Tech · GGSIPU</div>
+          <div class="ach-detail-text">Information Technology — GPA 9.09/10. Dec 2020–Jun 2024.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div style="position:relative;z-index:2;">
+      <h2 class="contact-title reveal">Let's build<br/><span class="hero-gradient-text">something great.</span></h2>
+      <p class="contact-sub reveal reveal-delay-1">Open to SDE roles — backend, distributed systems, cloud infrastructure.</p>
+      <div class="contact-links reveal reveal-delay-2">
+        <a class="contact-pill primary-pill" href="mailto:saiyamsachdeva40@gmail.com">✉ Email Me</a>
+        <a class="contact-pill" href="https://linkedin.com/in/saiyam-sachdeva-a79099216" target="_blank" rel="noopener">in LinkedIn</a>
+        <a class="contact-pill" href="https://github.com/saiyam118" target="_blank" rel="noopener">{ } GitHub</a>
+        <a class="contact-pill" href="tel:+919667516138">📱 +91 96675 16138</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <span>© 2025 Saiyam Sachdeva</span>
+    <span>New Delhi, India · Available for roles</span>
+  </footer>
+
+</div><!-- end scroll-container -->
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
